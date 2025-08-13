@@ -1,0 +1,33 @@
+﻿@model List<SpaceNewsViewModel>
+@{
+    Layout = "_LayoutSpaceStation";
+}
+
+<div class="content">
+    <div class="content-wrapper">
+            <div class="news-section">
+                <h1>Space Station News</h1>
+                <div class="news-container">
+                    @if (Model != null && Model.Count > 0)
+                    {
+                        foreach (var spaceNews in Model)
+                        {
+                            <div class="news-item">
+                                <img src="@spaceNews.ImageUrl" alt="News image" class="news-image">
+                                <div class="news-text">
+                                    <h3>@spaceNews.Title</h3>
+                                    <p>@spaceNews.Content</p>
+                                    <small>@spaceNews.DateAdded</small>
+                                    <a href="/SpaceStation/remove?id=@spaceNews.Id">delete</a>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <p class="no-news">No news available yet.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>

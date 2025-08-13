@@ -1,3 +1,101 @@
+/* _content/WebPortal/Views/Shared/CoffeShopPages/PageTest.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-41ngk98dkh] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-41ngk98dkh] {
+  color: #0077cc;
+}
+
+.btn-primary[b-41ngk98dkh] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-41ngk98dkh], .nav-pills .show > .nav-link[b-41ngk98dkh] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-41ngk98dkh] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-41ngk98dkh] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-41ngk98dkh] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-41ngk98dkh] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-41ngk98dkh] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/WebPortal/Views/Shared/CoffeShopPages/_LayoutCoffeShop.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-ez9o5ab56i] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-ez9o5ab56i] {
+  color: #0077cc;
+}
+
+.btn-primary[b-ez9o5ab56i] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-ez9o5ab56i], .nav-pills .show > .nav-link[b-ez9o5ab56i] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-ez9o5ab56i] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-ez9o5ab56i] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-ez9o5ab56i] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-ez9o5ab56i] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-ez9o5ab56i] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
 /* _content/WebPortal/Views/Shared/_Layout.cshtml.rz.scp.css */
 /* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
@@ -47,6 +145,55 @@ button.accept-policy[b-iujvud7zat] {
   white-space: nowrap;
   line-height: 60px;
 }
+/* _content/WebPortal/Views/Shared/_LayoutCompShop.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-tiltke4d9h] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-tiltke4d9h] {
+  color: #0077cc;
+}
+
+.btn-primary[b-tiltke4d9h] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-tiltke4d9h], .nav-pills .show > .nav-link[b-tiltke4d9h] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-tiltke4d9h] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-tiltke4d9h] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-tiltke4d9h] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-tiltke4d9h] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-tiltke4d9h] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
 /* _content/WebPortal/Views/Shared/_LayoutGirl.cshtml.rz.scp.css */
 /* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
@@ -90,6 +237,104 @@ button.accept-policy[b-7j4uwkwj8o] {
 }
 
 .footer[b-7j4uwkwj8o] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/WebPortal/Views/Shared/_LayoutSpaceStation.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-kqgpl76l23] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-kqgpl76l23] {
+  color: #0077cc;
+}
+
+.btn-primary[b-kqgpl76l23] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-kqgpl76l23], .nav-pills .show > .nav-link[b-kqgpl76l23] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-kqgpl76l23] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-kqgpl76l23] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-kqgpl76l23] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-kqgpl76l23] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-kqgpl76l23] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/WebPortal/Views/Shared/_LayoutTourism.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-nfik0tx92h] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-nfik0tx92h] {
+  color: #0077cc;
+}
+
+.btn-primary[b-nfik0tx92h] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-nfik0tx92h], .nav-pills .show > .nav-link[b-nfik0tx92h] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-nfik0tx92h] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-nfik0tx92h] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-nfik0tx92h] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-nfik0tx92h] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-nfik0tx92h] {
   position: absolute;
   bottom: 0;
   width: 100%;
